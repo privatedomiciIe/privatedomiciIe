@@ -9,17 +9,15 @@ https://github.com/user-attachments/assets/33c5e906-89aa-494e-8b32-e928295e1f1e
 </td>
 <td width="300" align="center" valign="middle">
 
-[rentry](https://rentry.co/amendment) ‎ [sp](https://possible.straw.page)‎ ‎ [gunslol](https://guns.lol/saiouma)‎ ‎ [ata](https://thragg.atabook.org)‎‎ ‎ [listo](https://listography.com/artillery)
+josh ⚣ hehim 17 mixed sp6(w5)94
 
-c+h enc,‎ ‎‎inspo is ok,‎‎‎ ‎ships dniuf/iwc‎ ‎ 
+c+h & inspo ok, mostly offt so w2i
 
-located @ ch, jjba, or w/buddies
+@ ch, roaming, or jjba (safe 1)
 
-i ♡ better call saul & breaking bad‎‎‎
+ima redo rentry or wtv i dont support them i use adblockers ok
 
-im an offtab warrior..‎‎‎ ‎ whisper 2 int
-
-<< keitan is the white guy in this clip
+i love violence district more than anything and thats on my kids
 
 </td>
 </tr>
