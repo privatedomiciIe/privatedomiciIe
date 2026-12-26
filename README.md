@@ -13,9 +13,11 @@ https://github.com/user-attachments/assets/33c5e906-89aa-494e-8b32-e928295e1f1e
 
 c+h enc,‎ ‎‎inspo is ok,‎‎‎ ‎ships dniuf/iwc‎ ‎ 
 
-located @ ch, jjba, or w/buddies‎‎‎
+located @ ch, jjba, or w/buddies
 
-im an offtab warrior,‎‎‎ ‎ whisp 2 int
+i ♡ better call saul & breaking bad‎‎‎
+
+im an offtab warrior..‎‎‎ ‎ whisper 2 int
 
 << keitan is the white guy in this clip
 
