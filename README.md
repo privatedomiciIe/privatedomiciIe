@@ -1,16 +1,28 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**privatedomiciIe/privatedomiciIe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table>
+<tr>
+<td width="300" align="center" valign="middle">
 
-Here are some ideas to get you started:
+https://github.com/user-attachments/assets/33c5e906-89aa-494e-8b32-e928295e1f1e
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</td>
+<td width="300" align="center" valign="middle">
+
+[rentry](https://rentry.co/amendment) ‎ [sp](https://possible.straw.page)‎ ‎ [gunslol](https://guns.lol/saiouma)‎ ‎ [ata](https://thragg.atabook.org)‎‎ ‎ [listo](https://listography.com/artillery)
+
+c+h enc,‎ ‎‎inspo is ok,‎‎‎ ‎ships dniuf/iwc‎ ‎ 
+
+located @ ch, jjba, or w/buddies‎‎‎
+
+im an offtab warrior,‎‎‎ ‎ whisp 2 int
+
+<< keitan is the white guy in this clip
+
+</td>
+</tr>
+</table>
+
+</div>
+
+
