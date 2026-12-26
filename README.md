@@ -15,8 +15,6 @@ c+h & inspo ok, mostly offt so w2i
 
 @ ch, roaming, or jjba (safe 1)
 
-ima redo rentry or wtv i dont support them i use adblockers ok
-
 i love violence district more than anything and thats on my kids
 
 </td>
