@@ -6,7 +6,7 @@
 
 <img width="1161" height="797" alt="IMG_6968" src="https://github.com/user-attachments/assets/7859ba92-d550-409e-9902-b83f0d0b9d17" />
 
-IM #10 SLASHER IN NORTH AMERICA
+IM #10 SLASHER IN NORTH AMERICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
 </td>
 <td width="300" align="center" valign="middle">
