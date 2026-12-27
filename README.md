@@ -11,13 +11,15 @@ i love my baby vd ripoff dbd and IM #10 SLASHER IN NORTH AMERICAAAAAAAAAAAAAAAAA
 </td>
 <td width="300" align="center" valign="middle">
 
-c+h & inspo ok, mostly offt so w2i
+c+h & inspo is OK! w2i, always offt
 
-@ ch, roaming, or jjba (safe 1)
+@ ch, roaming, or jjba (safe 1 mostly)
+
+my best friends ♡ [keitan](https://github.com/KeitanSoyou) & [inknii](https://github.com/shikinamiiii)
 
 i love violence district more than anything and thats on my kids
 
-[shitty rentry](https://rentry.co/totalitarianism)
+[rentry](https://rentry.co/totalitarianism) < use ad blockers ok
 
 </td>
 </tr>
