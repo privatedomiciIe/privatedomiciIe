@@ -6,7 +6,7 @@
 
 <img width="1161" height="797" alt="IMG_6968" src="https://github.com/user-attachments/assets/7859ba92-d550-409e-9902-b83f0d0b9d17" />
 
-i love my baby vd ripoff dbd and IM #10 SLASHER IN NORTH AMERICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+i love my baby vd ripoff dbd ok my rank went down but this wat it was yesterday 12/16/26 im workinf on it....
 
 </td>
 <td width="300" align="center" valign="middle">
