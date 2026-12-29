@@ -15,7 +15,7 @@ c+h & inspo is OK! w2i, always offt
 
 @ ch, roaming, or jjba (safe 1 mostly)
 
-my best friends ♡ [keitan](https://github.com/KeitanSoyou) & [inknii](https://github.com/shikinamiiii)
+bffs ♡ [keitan](https://github.com/KeitanSoyou) & [inknii](https://github.com/shikinamiiii) (who play pt)
 
 i love violence district more than anything and thats on my kids
 
